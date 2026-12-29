@@ -15,4 +15,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://steveudd-afk.github.io/aegis-recession-monitor/sitemap.xml
+Sitemap: https://pale-meridian-studio.github.io/aegis-recession-monitor/sitemap.xml

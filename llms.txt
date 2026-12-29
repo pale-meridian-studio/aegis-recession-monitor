@@ -2,8 +2,8 @@
 
 > Aegis US recession monitor, edition of Dec 28, 2026: 1 of 6 lights on: Calm. Roadmap stage: Cracks spread. AI credit crisis, as it happens: 1 of 6 readings at crisis level. Six tested recession warning lights plus a 2027 bear-scenario roadmap, updated each weekday from FRED, Treasury and Cboe data. Research, not investment advice.
 
-Page: https://steveudd-afk.github.io/aegis-recession-monitor/
-Feed: https://steveudd-afk.github.io/aegis-recession-monitor/feed.xml
+Page: https://pale-meridian-studio.github.io/aegis-recession-monitor/
+Feed: https://pale-meridian-studio.github.io/aegis-recession-monitor/feed.xml
 Edition: 2026-12-28
 
 ## Recession warning (tested 1976-2026; 3+ lights = Warning)
