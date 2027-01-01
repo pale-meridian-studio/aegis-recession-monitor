@@ -1,6 +1,6 @@
 # Aegis US recession monitor
 
-> Aegis US recession monitor, edition of Dec 31, 2026: 2 of 6 lights on: Watch. Roadmap stage: Cracks spread. AI credit crisis, as it happens: 1 of 6 readings at crisis level. Six tested recession warning lights plus a 2027 bear-scenario roadmap, updated each weekday from FRED, Treasury and Cboe data. Research, not investment advice.
+> Aegis US recession monitor, edition of Dec 31, 2026: 2 of 6 lights on: Watch. Roadmap stage: Cracks spread. AI credit strain: 1 of 6 readings at crisis level. Six tested recession warning lights plus a 2027 bear-scenario roadmap, updated each weekday from FRED, Treasury and Cboe data. Research, not investment advice.
 
 Page: https://pale-meridian-studio.github.io/aegis-recession-monitor/
 Feed: https://pale-meridian-studio.github.io/aegis-recession-monitor/feed.xml
@@ -40,11 +40,11 @@ Status: 2 of 6 lights on: Watch
 - not met: Junk-bond spread above 6% (now: 3.56%)
 - not met: S&P 500 35%+ below its record (now: 7.1% below)
 ### 2028: Bottoming [Not yet]
-- not met: S&P 500 near normal value (S&P about 4,077) (now: 15% of the way)
+- not met: S&P 500 near normal value (S&P about 3,880) (now: 14% of the way)
 - not met: Shiller CAPE at 22 or below (now: CAPE 37.6)
 - not tracked: Credit spreads peak and turn down (now: not tracked yet (under test))
 
-## AI credit crisis, as it happens: 1 of 6 readings at crisis level
+## AI credit strain: 1 of 6 readings at crisis level
 - Oracle 5-year default swap: 385 bp (Oct 2025: 76 to crisis: 600 bp)
 - CoreWeave 5-year default swap: 1,314 bp (calm: 300 to crisis: 2,500 bp)
 - NVIDIA 5-year default swap: 147 bp (calm: 30 to crisis: 250 bp)
